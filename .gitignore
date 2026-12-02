@@ -6,3 +6,5 @@ out/
 *.iml
 # Other mods' jars, used only for compiling. Not ours to redistribute.
 libs/
+# Modrinth page text, kept locally only
+MODRINTH.md
