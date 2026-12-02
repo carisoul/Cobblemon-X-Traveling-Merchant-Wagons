@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.cobblemon_x_tmwagons.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["WagonEntityMixin", "WagonCrowdMixin", "PokemonEntityMixin", "PlayerExtensionsMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

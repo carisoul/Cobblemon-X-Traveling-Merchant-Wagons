@@ -1,0 +1,11 @@
+{
+  "entity.cobblemon_x_tmwagons.harness": "Pokémon Harness",
+  "message.cobblemon_x_tmwagons.on_lead": "%s is on the lead. Right-click the wagon's shafts to hitch it.",
+  "message.cobblemon_x_tmwagons.off_lead": "%s was taken off the lead.",
+  "message.cobblemon_x_tmwagons.unhitched": "%s was unhitched.",
+  "message.cobblemon_x_tmwagons.not_a_puller": "%s can't pull a wagon.",
+  "message.cobblemon_x_tmwagons.not_owner": "Only this Pokémon's trainer can put it on a lead.",
+  "message.cobblemon_x_tmwagons.busy": "%s is busy right now.",
+  "message.cobblemon_x_tmwagons.already_hitched": "%s is already hitched.",
+  "message.cobblemon_x_tmwagons.small_carts_only": "This Pokémon is only strong enough to pull a small cart (Small Passenger Cart or Flatbed Cart)."
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "cobblemon_x_tmwagons",
+  "version": "${version}",
+  "name": "Cobblemon X Traveling Merchant Wagons",
+  "description": "Lets strong Pokémon (Rhyhorn, Ponyta, Mudsdale and friends) be hitched to Traveling Merchant Wagons in place of horses. Put your Pokémon on a lead, then right-click the wagon's shafts.",
+  "authors": [],
+  "license": "Apache-2.0",
+  "icon": "assets/cobblemon_x_tmwagons/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.cobblemon_x_tmwagons.CobbleWagons"],
+    "client": ["dev.cobblemon_x_tmwagons.client.CobbleWagonsClient"]
+  },
+  "mixins": [
+    "cobblemon_x_tmwagons.mixins.json",
+    { "config": "cobblemon_x_tmwagons.client.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "cobblemon": ">=1.8.0",
+    "tm_wagon": ">=1.0.4"
+  }
+}
